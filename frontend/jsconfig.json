@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "baseUrl": "./src",
+    "paths": {
+      "api": ["api"],
+      "store": ["store"],
+      "pages": ["pages"],
+      "utils": ["utils"],
+      "config": ["config"],
+      "routes": ["routes"],
+      "layouts": ["layouts"],
+      "schemas": ["schemas"],
+      "providers": ["providers"],
+      "components": ["components"],
+      "hooks": ["hooks"],
+      "contexts": ["contexts"]
+    }
+  },
+  "exclude": ["node_modules", "public", ".vscode"]
+}
